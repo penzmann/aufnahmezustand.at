@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /anfragen/
+Disallow: /anleitung-netcup-und-pflege.html
+Sitemap: https://aufnahmezustand.at/sitemap.xml

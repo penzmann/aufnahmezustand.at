@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5"><title>Verfügbarkeit – Aufnahmezustand.at – Die Fotobox</title><meta name="description" content="Verfügbarkeit prüfen für Aufnahmezustand.at – Die Fotobox."><link rel="icon" href="favicon.svg" type="image/svg+xml"><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/css/style.css"></head><body>
+<div class="particles" id="particles"></div>
+<header class="nav" id="nav"><div class="nav__inner"><a href="index.html" class="nav__brand"><div class="nav__icon">A</div><span class="nav__name">Die Fotobox</span></a><nav class="nav__links"><a href="leistungen.html">Leistungen</a><a href="preise.html">Preise</a><a href="galerie.html">Galerie</a><a href="reservierung.html" style="color:#fff">Verfügbarkeit</a><a href="faq.html">FAQ</a><a href="index.html#kontakt">Kontakt</a></nav><div class="nav__cta"><a href="kundenfotos.html" class="nav__pill nav__pill--outline">📁 Kundenfotos</a><a href="index.html#kontakt" class="nav__pill nav__pill--gold">Anfragen</a></div><button class="nav__hamburger" id="hamburger" onclick="toggleMobileMenu()" aria-label="Menü"><span></span><span></span><span></span></button></div></header>
+<div class="mobile-menu" id="mobile-menu"><a href="index.html" onclick="toggleMobileMenu()">Home</a><a href="leistungen.html" onclick="toggleMobileMenu()">Leistungen</a><a href="preise.html" onclick="toggleMobileMenu()">Preise</a><a href="reservierung.html" onclick="toggleMobileMenu()">Verfügbarkeit</a><a href="faq.html" onclick="toggleMobileMenu()">FAQ</a><a href="index.html#kontakt" onclick="toggleMobileMenu()">Kontakt</a><a href="kundenfotos.html" onclick="toggleMobileMenu()" style="color:var(--sky)">📁 Kundenfotos</a></div>
+
+<div class="page-header"><div class="container"><a href="index.html" class="back-link">← Zurück</a><div class="tag">Verfügbarkeit</div><h1 class="heading">Wann ist die Fotobox <span class="gradient-gold">frei?</span></h1><p class="desc desc--center">Prüfe hier, ob dein Wunschtermin noch verfügbar ist. Fahre über einen Tag, um Details zu sehen. Für eine verbindliche Reservierung schreib mir einfach!</p></div></div>
+
+<section class="section--sm"><div class="container" style="max-width:600px">
+  <!-- KALENDER: Daten kommen aus assets/data/verfuegbarkeit.json -->
+  <div id="calendar" style="background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:28px"></div>
+
+  <div class="reveal" style="margin-top:24px;padding:20px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius)">
+    <h3 style="font-size:14px;font-weight:800;margin-bottom:8px;color:var(--gold)">Wochenend-Pakete</h3>
+    <p style="font-size:13px;color:var(--text-2);font-weight:300;line-height:1.7">Ein Wochenende läuft von <strong style="color:var(--text)">Freitag 18:00 Uhr bis Sonntag 18:00 Uhr</strong>. Standard: € 570 · Premium: € 870. Persönliche Betreuung vor und nach dem Event. Während des Events: telefonischer Support und Fernwartung. Feiertage: individuelle Regelung.</p>
+  </div>
+
+  
+  <div class="reveal" style="margin-top:18px;padding:20px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius)">
+    <h3 style="font-size:14px;font-weight:800;margin-bottom:8px;color:var(--violet)">So funktioniert der Kalender</h3>
+    <p style="font-size:13px;color:var(--text-2);font-weight:300;line-height:1.7"><strong style="color:var(--text)">Wochenenden</strong> (Sa/So) sind automatisch violett markiert. <strong style="color:var(--text)">Feiertage</strong> erscheinen orange – fahre mit der Maus darüber, um den Namen zu sehen. <strong style="color:var(--text)">Reservierte Tage</strong> sind pink, <strong style="color:var(--text)">angefragte Tage</strong> blau.</p>
+    <p style="font-size:12px;color:var(--text-3);margin-top:8px">Die Verfügbarkeit wird regelmäßig aktualisiert. Fahre über einen Tag, um Details zu sehen. Für eine verbindliche Reservierung schreib mir einfach!</p>
+  </div>
+
+  <div class="reveal" style="margin-top:18px;padding:20px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius)">
+    <h3 style="font-size:14px;font-weight:800;margin-bottom:8px;color:var(--teal)">Support während deines Events</h3>
+    <p style="font-size:13px;color:var(--text-2);font-weight:300;line-height:1.7"><strong style="color:var(--text)">Persönliche Betreuung</strong> vor und nach dem Event. Während des Events: <strong style="color:var(--text)">telefonischer Support jederzeit</strong> und bei Bedarf <strong style="color:var(--text)">Fernwartung</strong> per Software. Du bist nie allein! <strong style="color:var(--orange)">Wichtig: Internet (WLAN oder Hotspot) am Veranstaltungsort ist unbedingt erforderlich</strong> – für den Foto-Upload und die Fernwartung.</p>
+  </div>
+
+  <div class="text-center" style="margin-top:28px">
+    <a href="index.html#kontakt" class="btn btn--gold">Termin anfragen <span class="arrow">›</span></a>
+  </div>
+</div></section>
+
+<footer class="footer"><div class="footer__inner"><div class="footer__brand"><div class="footer__brand-name">AUFNAHMEZUSTAND.AT – DIE FOTOBOX</div><p>Daniel Penzendorfer · St. Valentin</p></div><div class="footer__columns"><div class="footer__column"><h4>Seiten</h4><a href="index.html">Home</a><a href="preise.html">Preise</a><a href="faq.html">FAQ</a></div><div class="footer__column"><h4>Rechtliches</h4><a href="agb.html">AGB</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a></div></div></div><div class="footer__made"><span style="font-size:13px;color:var(--text-3)">Made in Austria <span class="footer__heart">❤️</span></span></div></footer>
+<script src="assets/js/main.js"></script>
+</body></html>

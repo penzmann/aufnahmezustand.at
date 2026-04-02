@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5">
+<title>Aufnahmezustand.at – Die Fotobox | Premium Fotobox Verleih NÖ & OÖ</title>
+<meta name="description" content="Aufnahmezustand.at – Die Fotobox: Professioneller Fotobox Verleih für Hochzeiten, Firmenfeiern und Events in NÖ und OÖ. Fotos, Videos, Bumerangs, Sofortdruck, Greenscreen.">
+<meta name="theme-color" content="#050505">
+<meta property="og:title" content="Aufnahmezustand.at – Die Fotobox">
+<meta property="og:description" content="Premium Fotobox Verleih. Fotos, Videos, Bumerangs, Sofortdruck und Greenscreen-Effekte.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://aufnahmezustand.at">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/print.css">
+</head>
+<body>
+<div class="particles" id="particles"></div>
+
+<!-- NAV -->
+<header class="nav" id="nav"><div class="nav__inner">
+  <a href="#top" class="nav__brand"><div class="nav__icon">A</div><span class="nav__name">Die Fotobox</span></a>
+  <nav class="nav__links"><a href="leistungen.html">Leistungen</a><a href="#features">Features</a><a href="preise.html">Preise</a><a href="galerie.html">Galerie</a><a href="reservierung.html">Verfügbarkeit</a><a href="faq.html">FAQ</a><a href="#kontakt">Kontakt</a></nav>
+  <div class="nav__cta"><a href="kundenfotos.html" class="nav__pill nav__pill--outline">📁 Kundenfotos</a><a href="#kontakt" class="nav__pill nav__pill--gold">Anfragen</a></div>
+  <button class="nav__hamburger" id="hamburger" onclick="toggleMobileMenu()" aria-label="Menü"><span></span><span></span><span></span></button>
+</div></header>
+<div class="mobile-menu" id="mobile-menu"><a href="#top" onclick="toggleMobileMenu()">Home</a><a href="leistungen.html" onclick="toggleMobileMenu()">Leistungen</a><a href="#features" onclick="toggleMobileMenu()">Features</a><a href="preise.html" onclick="toggleMobileMenu()">Preise</a><a href="galerie.html" onclick="toggleMobileMenu()">Galerie</a><a href="reservierung.html" onclick="toggleMobileMenu()">Verfügbarkeit</a><a href="faq.html" onclick="toggleMobileMenu()">FAQ</a><a href="#kontakt" onclick="toggleMobileMenu()">Kontakt</a><a href="kundenfotos.html" onclick="toggleMobileMenu()" style="color:var(--sky)">📁 Kundenfotos</a></div>
+
+<!-- 1. HERO -->
+<section class="hero" id="top">
+  <div class="hero__bg hero__bg--party"></div>
+  <div class="hero__glow hero__glow--1"></div><div class="hero__glow hero__glow--2"></div><div class="hero__glow hero__glow--3"></div>
+  <div class="hero__content">
+    <!-- ═══ LOGO ERSETZEN ═══
+    Eigenes Logo als assets/img/logo.png oder .svg hochladen.
+    Dann hier den Dateinamen ändern.
+    Größe ändern: In style.css nach .logo-hero suchen und max-width anpassen.
+    Logo als Hintergrund: Siehe anleitung-netcup-und-pflege.html
+    ═══════════════════ -->
+    <img src="assets/img/logo-placeholder.svg" alt="Aufnahmezustand.at – Die Fotobox Logo" class="logo-hero" loading="eager">
+    <p class="hero-moment">Dein Moment. Dein Foto. Dein Erlebnis.</p>
+    <div class="hero__pill"><span class="hero__dot"></span>Premium Fotobox · NÖ &amp; OÖ · auf Anfrage weiter</div>
+    <h1 class="heading heading--hero"><span class="gradient-gold">Momente</span><br>die <span class="gradient-violet">bleiben.</span></h1>
+    <p class="hero__sub">Profi-Fotos, Studiolicht, Sofortdruck, Bumerangs, Videos und Greenscreen – jede Menge Spaß für deine Gäste!</p>
+    <div class="hero__buttons">
+      <a href="#kontakt" class="btn btn--gold">Jetzt anfragen <span class="arrow">›</span></a>
+      <a href="kundenfotos.html" class="btn btn--outline">📁 Kundenfotos</a>
+    </div>
+  </div>
+  <div class="hero__scroll"><span>Scroll</span><div class="hero__scroll-bar"></div></div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee"><div class="marquee__track"><span>Hochzeiten</span><span class="dot">●</span><span>Firmenfeiern</span><span class="dot">●</span><span>Geburtstage</span><span class="dot">●</span><span>Bälle</span><span class="dot">●</span><span>Messen</span><span class="dot">●</span><span>Galas</span><span class="dot">●</span><span>Weihnachtsfeiern</span><span class="dot">●</span><span>Sommerfeste</span><span class="dot">●</span><span>Hochzeiten</span><span class="dot">●</span><span>Firmenfeiern</span><span class="dot">●</span><span>Geburtstage</span><span class="dot">●</span><span>Bälle</span><span class="dot">●</span><span>Messen</span><span class="dot">●</span><span>Galas</span><span class="dot">●</span><span>Weihnachtsfeiern</span><span class="dot">●</span><span>Sommerfeste</span><span class="dot">●</span></div></div>
+
+<!-- 2. TRUST BAR -->
+<section class="section--sm section--gold">
+<div class="container">
+  <div class="text-center reveal" style="max-width:800px;margin:0 auto">
+    <p style="font-size:16px;font-weight:300;color:var(--text-2);line-height:1.9">Stell dir vor: Deine Gäste lachen, posieren, setzen verrückte Hüte auf – und Sekunden später halten sie einen perfekten Ausdruck in der Hand oder haben das Video schon am Handy. Vom ersten „Cheese!" bis zum letzten Bumerang: <strong style="color:var(--text)">Aufnahmezustand.at – Die Fotobox</strong> macht dein Event unvergesslich.</p>
+  </div>
+  <div class="grid-3 reveal" style="margin-top:28px">
+    <div style="text-align:center;padding:16px"><div style="font-size:28px;margin-bottom:6px">📷</div><div style="font-size:13px;font-weight:700">Studioqualität</div><div style="font-size:11px;color:var(--text-3)">Canon EOS R100 + Studioblitz</div></div>
+    <div style="text-align:center;padding:16px"><div style="font-size:28px;margin-bottom:6px">🖨️</div><div style="font-size:13px;font-weight:700">Sofortdruck</div><div style="font-size:11px;color:var(--text-3)">Laborqualität in Sekunden</div></div>
+    <div style="text-align:center;padding:16px"><div style="font-size:28px;margin-bottom:6px">🎬</div><div style="font-size:13px;font-weight:700">Videos &amp; Bumerangs</div><div style="font-size:11px;color:var(--text-3)">Das Highlight für deine Gäste</div></div>
+    <div style="text-align:center;padding:16px"><div style="font-size:28px;margin-bottom:6px">📱</div><div style="font-size:13px;font-weight:700">QR → Handy</div><div style="font-size:11px;color:var(--text-3)">Fotos sofort am Handy</div></div>
+    <div style="text-align:center;padding:16px"><div style="font-size:28px;margin-bottom:6px">🟢</div><div style="font-size:13px;font-weight:700">Greenscreen</div><div style="font-size:11px;color:var(--text-3)">Kreative Hintergründe</div></div>
+    <div style="text-align:center;padding:16px"><div style="font-size:28px;margin-bottom:6px">🚚</div><div style="font-size:13px;font-weight:700">Persönliche Betreuung</div><div style="font-size:11px;color:var(--text-3)">Vor & nach dem Event · Fernwartung</div></div>
+  </div>
+</div>
+</section>
+
+<!-- 3. LEISTUNGEN / ANLÄSSE -->
+<section class="section section--violet" id="features">
+<div class="container">
+  <div class="text-center reveal"><div class="tag">Aufnahmezustand.at – Die Fotobox</div><h2 class="heading">Keine gewöhnliche Fotobox.<br><span class="gradient-violet">Ein Erlebnis.</span></h2></div>
+  <div class="grid-3">
+    <div class="card reveal"><div class="card__icon" style="background:rgba(212,175,55,.08)">📷</div><h3 class="card__title">Canon EOS R100</h3><p class="card__text">24,1 Megapixel, Dual Pixel AF. Gestochen scharfe, farbechte Bilder in Studioqualität.</p></div>
+    <div class="card reveal"><div class="card__icon" style="background:rgba(236,72,153,.05)">⚡</div><h3 class="card__title">Gewaltiger Studioblitz</h3><p class="card__text">Walimex pro Newcomer 300 II: 300 Ws – leuchtet selbst die dunkelsten Räume perfekt aus!</p></div>
+    <div class="card reveal"><div class="card__icon" style="background:rgba(139,92,246,.05)">🎬</div><span class="card__badge">Highlight: Bumerangs &amp; Videos!</span><h3 class="card__title">Fotos, Videos und Bumerangs</h3><p class="card__text">Das absolute Alleinstellungsmerkmal! Nicht nur Fotos – auch Bumerangs und Videos direkt am Touchscreen.</p></div>
+    <div class="card reveal"><div class="card__icon" style="background:rgba(56,189,248,.05)">📱</div><h3 class="card__title">QR-Code → Handy</h3><p class="card__text">QR-Code wird nach der Auslösung am Display angezeigt. Handy hinhalten – Foto landet in der Fotobibliothek! Nach dem Event bekommst du einen Link mit allen Fotos.</p></div>
+    <div class="card reveal"><div class="card__icon" style="background:rgba(45,212,191,.05)">🖨️</div><h3 class="card__title">DNP DS 620 Labordruck</h3><p class="card__text">Thermosublimation – Ausdrucke in 10×15 cm oder halbiert als doppelte 5×15-Streifen. Laborqualität! Wischfest, UV-beständig, brillant!</p></div>
+    <div class="card reveal"><div class="card__icon" style="background:rgba(251,146,60,.05)">🟢</div><h3 class="card__title">Greenscreen &amp; mehr</h3><p class="card__text">Kreative Hintergründe, individuelle Layouts, Collagen, Streifen, Logos – alles möglich mit PSPhotoBox.</p></div>
+  </div>
+</div>
+</section>
+
+<!-- COUNTERS -->
+<div class="counters" id="counters">
+  <div class="text-center reveal"><div class="counter__value gradient-gold" data-target="24" data-suffix=",1 MP">0</div><div class="counter__label">Auflösung</div></div>
+  <div class="text-center reveal"><div class="counter__value gradient-violet" data-target="300" data-suffix=" Ws">0</div><div class="counter__label">Blitzleistung</div></div>
+  <div class="text-center reveal"><div class="counter__value gradient-sky" data-target="15" data-suffix=" km">0</div><div class="counter__label">Gratis Anfahrt</div></div>
+  <div class="text-center reveal"><div class="counter__value" style="background:linear-gradient(135deg,var(--teal),var(--lime));-webkit-background-clip:text;-webkit-text-fill-color:transparent" data-target="100" data-suffix="%">0</div><div class="counter__label">Spaßfaktor</div></div>
+</div>
+
+<!-- VIDEO -->
+<section class="section section--pink">
+<div class="container"><div class="text-center reveal" style="margin-bottom:28px"><div class="tag">Live erleben</div><h2 class="heading">So sieht es aus. <span class="gradient-sky">In Aktion.</span></h2></div>
+<!-- VIDEO ERSETZEN: dQw4w9WgXcQ durch echte Video-ID ersetzen -->
+<div class="video-frame reveal"><iframe src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?rel=0&modestbranding=1" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope" allowfullscreen loading="lazy" title="Aufnahmezustand.at – Die Fotobox in Aktion"></iframe></div>
+</div></section>
+
+<!-- 5. PREISVORSCHAU -->
+<section class="section section--gold" id="preise">
+<div class="container"><div class="text-center reveal" style="margin-bottom:36px"><div class="tag">Pakete und Preise</div><h2 class="heading">Transparent. Fair. <span class="gradient-gold">Premium.</span></h2><p class="desc desc--center">Fixpreise inkl. 20 % USt. Persönliche Lieferung, Auf- und Abbau inklusive. Kaution: € 150 (wird bei der Endabrechnung gegengerechnet).</p></div>
+<div class="pricing-grid reveal">
+  <div class="pricing-card"><span class="pricing-badge pricing-badge--standard">Standard</span><div class="pricing-name">Cloud + QR + Download</div><div class="pricing-sub">Fotos, Videos und Bumerangs digital</div><div class="pricing-price"><span class="pricing-price__currency">€</span><span class="pricing-price__amount">250</span><span class="pricing-price__period">/ Event</span></div>
+  <ul class="pricing-features"><li><span class="check">✓</span>Canon EOS R100</li><li><span class="check">✓</span>Studioblitz 300 Ws</li><li><span class="check">✓</span>Fotos, Videos und Bumerangs</li><li><span class="check">✓</span>15-Zoll-Touchscreen</li><li><span class="check">✓</span>QR-Code → direkt aufs Handy</li><li><span class="check">✓</span>Individuelles Template</li><li><span class="check">✓</span>Kostenlose Requisiten</li><li><span class="check">✓</span>Anfahrt bis 15 km</li><li class="off"><span class="cross">✗</span>Sofortdruck</li></ul>
+  <a href="#kontakt" class="btn btn--outline btn--full">Anfragen</a></div>
+  <div class="pricing-card pricing-card--hot"><span class="pricing-badge pricing-badge--premium">★ Premium</span><div class="pricing-name">Cloud + Sofortdruck</div><div class="pricing-sub">Das volle Erlebnis</div><div class="pricing-price"><span class="pricing-price__currency">€</span><span class="pricing-price__amount">390</span><span class="pricing-price__period">/ Event</span></div>
+  <ul class="pricing-features"><li><span class="check">✓</span>Alles aus Standard</li><li><span class="check">✓</span><strong style="color:var(--violet)">DNP DS 620 Sofortdruck</strong></li><li><span class="check">✓</span>Laborqualität (Thermosublimation)</li><li><span class="check">✓</span>10×15 cm oder 5×15-Streifen</li><li><span class="check">✓</span>Betreuung vor Ort</li><li><span class="check">✓</span>Anfahrt bis 15 km</li></ul>
+  <a href="#kontakt" class="btn btn--violet btn--full">Anfragen <span class="arrow">›</span></a></div>
+</div>
+<p class="text-center reveal" style="margin-top:20px;font-size:11px;color:var(--text-3)">Kaution: € 150 (Endabrechnung) · Folgetag: € 190 / € 350 · Wochenende (Fr 18 – So 18): € 570 / € 870 · Ab 15 km: € 0,50/km · PayPal: +€ 12 · Ab 70 Ausdrucke: € 0,90/Stk. · <a href="preise.html" style="color:var(--gold)">Alle Details</a> · <a href="agb.html" style="color:var(--gold)">AGB</a></p>
+</div></section>
+
+<!-- 6. ABLAUF -->
+<section class="section"><div class="container"><div class="reveal"><div class="tag">So einfach geht es</div><h2 class="heading">In 5 Schritten <span class="gradient-gold">zum perfekten Event.</span></h2></div><div style="max-width:660px">
+  <div class="step reveal"><div class="step__number">01</div><div><h3 class="step__title">Schreib uns!</h3><p class="step__text">Wunschtermin, Ort und ein paar Worte. Antwort innerhalb von 24 Stunden. 100 % Verschiebegarantie!</p></div></div>
+  <div class="step reveal"><div class="step__number">02</div><div><h3 class="step__title">Design abstimmen</h3><p class="step__text">Individuelles Template – Collagen, Streifen, Logos. Vorschau zur Freigabe.</p></div></div>
+  <div class="step reveal"><div class="step__number">03</div><div><h3 class="step__title">Persönliche Lieferung</h3><p class="step__text">Kein Versand! Wir liefern, bauen auf und testen. 1×1 m fürs Stativ, dazu mindestens 2 m Breite und 3–4 m Abstand zu den Gästen. Nur eine Steckdose (10-m-Kabel inklusive). Internet (WLAN oder Hotspot) wird benötigt.</p></div></div>
+  <div class="step reveal"><div class="step__number">04</div><div><h3 class="step__title">Party!</h3><p class="step__text">15-Zoll-Touchscreen, Start drücken – fertig! Fotos, Videos, Bumerangs, Greenscreen. Während des Events: telefonischer Support und Fernwartung jederzeit! Während des Events erreichst du mich jederzeit telefonisch – plus Fernwartung bei Bedarf.</p></div></div>
+  <div class="step reveal" style="border:none"><div class="step__number">05</div><div><h3 class="step__title">Abholung</h3><p class="step__text">Abholung fix am Folgetag bis 14:00 Uhr (kein Verbleib an der Eventörtlichkeit). Du bekommst nach dem Event einen Link mit allen Fotos.</p></div></div>
+</div></div></section>
+
+<!-- 7. MINI-CHECKLISTE -->
+<section class="section--sm section--gold"><div class="container"><div class="text-center reveal" style="margin-bottom:28px"><div class="tag">Gut vorbereitet</div><h2 class="heading">Was du <span class="gradient-gold">vor Ort brauchst.</span></h2></div>
+<div class="checklist reveal">
+  <div class="checklist-item"><div class="checklist-icon" style="background:rgba(212,175,55,.08);border:1px solid rgba(212,175,55,.1)">🔌</div><div><div class="checklist-title">Eine normale Steckdose</div><div class="checklist-desc">230 V, ganz normal. Ein 10-m-Verlängerungskabel ist inklusive.</div></div></div>
+  <div class="checklist-item"><div class="checklist-icon" style="background:rgba(139,92,246,.05);border:1px solid rgba(139,92,246,.08)">📐</div><div><div class="checklist-title">1×1 m Stativ + 2 m Breite + 3–4 m Abstand</div><div class="checklist-desc">Für das Stativ reicht 1×1 m. Sinnvoll sind mindestens 2 m Breite und 3–4 m Abstand zu den Gästen.</div></div></div>
+  <div class="checklist-item"><div class="checklist-icon" style="background:rgba(56,189,248,.05);border:1px solid rgba(56,189,248,.08)">🪑</div><div><div class="checklist-title">Kleiner Tisch (empfohlen)</div><div class="checklist-desc">Für die lustigen Requisiten – Hüte, Brillen, Schilder und mehr!</div></div></div>
+  <div class="checklist-item"><div class="checklist-icon" style="background:rgba(236,72,153,.05);border:1px solid rgba(236,72,153,.08)">📶</div><div><div class="checklist-title">Internetverbindung (unbedingt erforderlich!)</div><div class="checklist-desc">WLAN oder mobiler Hotspot. Wird für den Foto-Upload in die Cloud und für die Fernwartung benötigt.</div></div></div>
+  <div class="checklist-item" style="border:none"><div class="checklist-icon" style="background:rgba(45,212,191,.05);border:1px solid rgba(45,212,191,.08)">☀️</div><div><div class="checklist-title">Trockener, ebener Untergrund</div><div class="checklist-desc">Drinnen oder draußen – Hauptsache trocken und stabil.</div></div></div>
+</div></div></section>
+
+<!-- 8. ÜBER DANIEL -->
+<section class="section"><div class="container"><div class="text-center reveal" style="margin-bottom:28px"><div class="tag">Dein Ansprechpartner</div><h2 class="heading">Das Gesicht hinter <span class="gradient-violet">der Fotobox.</span></h2></div>
+<div class="daniel-grid reveal">
+  <div class="daniel-photo"><!-- BILD ERSETZEN: assets/img/daniel-profil-placeholder.jpg --><img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80" alt="Daniel Penzendorfer" loading="lazy"></div>
+  <div><div class="daniel-name">Daniel Penzendorfer</div><div class="daniel-role">Gründer von Aufnahmezustand.at – Die Fotobox</div>
+  <p class="daniel-text">Hi! Ich bin Daniel – Technik-Nerd, Foto-Enthusiast und der Mensch, der dafür sorgt, dass deine Gäste den Abend ihres Lebens haben. Von der ersten Anfrage bis zum letzten Bumerang-Video bin ich persönlich für dich da – vor und nach dem Event vor Ort, während des Events jederzeit per Telefon und Fernwartung erreichbar. Keine Callcenter, keine anonymen Mails – nur du und ich. Und eine ziemlich geniale Fotobox.</p>
+  <p class="daniel-text" style="margin-top:8px">Bei offenen Fragen ruf mich einfach an: <a href="tel:+436641902024" style="color:var(--gold);font-weight:600">+43 664 190 20 24</a></p></div>
+</div></div></section>
+
+<!-- 9. FAQ-VORSCHAU -->
+<section class="section section--violet" id="faq"><div class="container">
+  <div class="reveal"><div class="tag">Häufige Fragen</div><h2 class="heading">Alles, was du <span class="gradient-gold">wissen musst.</span></h2></div>
+  <div class="reveal">
+    <div class="faq-category" style="color:var(--gold)">🎯 Kurzüberblick</div>
+    <div class="faq-item"><div class="faq-question">Was kostet die Fotobox?<span class="faq-question__icon">+</span></div><div class="faq-answer"><div class="faq-answer__inner"><strong>Fixpreise</strong> inkl. 20 % USt.: <strong>Standard ab € 250</strong>, <strong>Premium € 390</strong>. Folgetag: Standard € 190 / Premium € 350. Komplettes Wochenende (Fr 18 – So 18): Standard € 570 / Premium € 870. Kaution: <strong>€ 150</strong> (wird bei der Endabrechnung gegengerechnet). PayPal: +€ 12. Ab 70 Ausdrucke: € 0,90/Stk. (am PC abgelesen). Ab 15 km: € 0,50/km.</div></div></div>
+    <div class="faq-item"><div class="faq-question">Kann die Fotobox auch Videos und Bumerangs?<span class="faq-question__icon">+</span></div><div class="faq-answer"><div class="faq-answer__inner"><strong>Ja – unser Alleinstellungsmerkmal!</strong> Neben Fotos auch <strong>Bumerangs und Videos</strong>. Plus: Greenscreen-Effekte, individuelle Layouts und QR-Code direkt aufs Handy.</div></div></div>
+    <div class="faq-item"><div class="faq-question">Wie kommen meine Gäste an die Fotos?<span class="faq-question__icon">+</span></div><div class="faq-answer"><div class="faq-answer__inner"><strong>QR-Code</strong> wird nach der Auslösung am Display angezeigt. Handy hinhalten – das Foto landet direkt in der Fotobibliothek. Zusätzlich Sofortdrucke beim Premium-Paket.</div></div></div>
+    <div class="faq-item"><div class="faq-question">Wie viel Platz brauche ich?<span class="faq-question__icon">+</span></div><div class="faq-answer"><div class="faq-answer__inner"><strong>1×1 m</strong> fürs Stativ. Sinnvoll: <strong>mindestens 2 m Breite und 3–4 m Abstand</strong> zu den Gästen. Nur <strong>eine Steckdose</strong> nötig – <strong>10-m-Kabel</strong> inklusive.</div></div></div>
+  </div>
+  <div class="text-center reveal" style="margin-top:28px"><a href="faq.html" class="btn btn--outline">Alle FAQ ansehen <span class="arrow">›</span></a></div>
+</div></section>
+
+<!-- 10. KONTAKT -->
+<section class="section" id="kontakt"><div class="container"><div class="contact-grid">
+  <div class="reveal"><div class="tag">Kontakt</div><h2 class="heading" style="font-size:clamp(24px,3.5vw,38px)">Lass uns <span class="gradient-gold">sprechen.</span></h2><p style="font-size:14px;color:var(--text-2);font-weight:300;line-height:1.7;margin-bottom:22px">Dein Event verdient das Beste. Schreib mir oder ruf direkt an! Bei offenen Fragen kannst du mich gerne anrufen.</p>
+    <div class="contact-item"><div class="contact-item__icon">📍</div><div><div class="contact-item__label">Adresse</div><div class="contact-item__value">Siegfriedstraße 3, 4300 St. Valentin</div></div></div>
+    <div class="contact-item"><div class="contact-item__icon">📧</div><div><div class="contact-item__label">E-Mail</div><div class="contact-item__value"><a href="mailto:daniel@aufnahmezustand.at">daniel@aufnahmezustand.at</a></div></div></div>
+    <div class="contact-item"><div class="contact-item__icon">📱</div><div><div class="contact-item__label">Telefon / Notfall-Hotline</div><div class="contact-item__value"><a href="tel:+436641902024">+43 664 190 20 24</a></div></div></div>
+    <div class="contact-item"><div class="contact-item__icon">🌐</div><div><div class="contact-item__label">Web</div><div class="contact-item__value"><a href="https://aufnahmezustand.at">aufnahmezustand.at</a></div></div></div>
+  </div>
+  <form class="form reveal" id="contact-form" novalidate>
+    <input type="text" name="fax_nr" style="position:absolute;left:-9999px;opacity:0" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="form__row"><div class="form__group"><label class="form__label">Vorname *</label><input type="text" name="vorname" class="form__input" placeholder="Max" required></div><div class="form__group"><label class="form__label">Nachname *</label><input type="text" name="nachname" class="form__input" placeholder="Mustermann" required></div></div>
+    <div class="form__row"><div class="form__group"><label class="form__label">E-Mail *</label><input type="email" name="email" class="form__input" placeholder="max@beispiel.at" required></div><div class="form__group"><label class="form__label">Telefon</label><input type="tel" name="telefon" class="form__input" placeholder="+43 660 ..."></div></div>
+    <div class="form__row"><div class="form__group"><label class="form__label">Event-Art</label><select name="event" class="form__select"><option value="">Wählen ...</option><option>Hochzeit</option><option>Firmenfeier</option><option>Geburtstag</option><option>Ball / Gala</option><option>Weihnachtsfeier</option><option>Sonstiges</option></select></div><div class="form__group"><label class="form__label">Wunschtermin</label><input type="date" name="datum" class="form__input"></div></div>
+    <div class="form__row"><div class="form__group"><label class="form__label">Paket</label><select name="paket" class="form__select"><option>Wählen ...</option><option>Standard (ab € 250)</option><option>Premium (€ 390)</option><option>Wochenende Standard (€ 570)</option><option>Wochenende Premium (€ 870)</option><option>Noch unsicher</option></select></div><div class="form__group"><label class="form__label">Veranstaltungsort</label><input type="text" name="ort" class="form__input" placeholder="Stadt / Adresse"></div></div>
+    <div class="form__group"><label class="form__label">Nachricht</label><textarea name="nachricht" class="form__textarea" placeholder="Erzähle mir von deinem Event ..."></textarea></div>
+    <div class="form__message" id="form-message"></div>
+    <button type="submit" class="btn btn--gold btn--full" id="submit-btn"><span id="submit-text">Anfrage senden</span> <span class="arrow">›</span></button>
+    <p style="font-size:9px;color:var(--text-3);text-align:center">Mit dem Absenden akzeptierst du die <a href="datenschutz.html" style="color:var(--violet)">Datenschutzerklärung</a> und die <a href="agb.html" style="color:var(--gold)">AGB</a>.</p>
+  </form>
+</div></div></section>
+
+<!-- 11. FOOTER -->
+<footer class="footer"><div class="footer__inner">
+  <div class="footer__brand">
+    <!-- FOOTER-LOGO ERSETZEN -->
+    <img src="assets/img/logo-footer-placeholder.svg" alt="Aufnahmezustand.at – Die Fotobox" class="logo-footer">
+    <p>Premium Fotobox Verleih · Daniel Penzendorfer · St. Valentin</p>
+  </div>
+  <div class="footer__columns">
+    <div class="footer__column"><h4>Seiten</h4><a href="index.html">Home</a><a href="leistungen.html">Leistungen</a><a href="technik-und-features.html">Technik</a><a href="preise.html">Preise</a><a href="reservierung.html">Verfügbarkeit</a><a href="galerie.html">Galerie</a><a href="faq.html">FAQ</a></div>
+    <div class="footer__column"><h4>Service</h4><a href="kundenfotos.html">Kundenfotos</a><a href="mietvertrag.html">Mietvertrag</a><a href="#kontakt">Kontakt</a></div>
+    <div class="footer__column"><h4>Rechtliches</h4><a href="agb.html">AGB</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a></div>
+  </div>
+</div>
+<div class="footer__made">
+  <a href="https://instagram.com/aufnahmezustand.at" target="_blank" rel="noopener" class="footer__instagram"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>@aufnahmezustand.at</a><br>
+  <span style="font-size:13px;color:var(--text-3)">Made in Austria <span class="footer__heart">❤️</span></span>
+</div>
+<div class="footer__bottom"><p>© 2026 Aufnahmezustand.at – Die Fotobox · Daniel Penzendorfer · Siegfriedstraße 3, 4300 St. Valentin</p><div><a href="agb.html">AGB</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a></div></div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
